@@ -145,4 +145,4 @@ The bigger loss is the **False Negative**, so the models were evaluated with **R
 ## 👤 Author
 
 **Your Name**
-[LinkedIn](https://www.linkedin.com/in/karanmeher/) · [GitHub](https://github.com/karan-meher)
+[LinkedIn](https://www.linkedin.com/in/jasvir-singh-1b7bb1202) 
